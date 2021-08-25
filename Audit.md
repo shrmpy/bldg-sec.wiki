@@ -1,6 +1,6 @@
 ### Building Keys
 
-| role | master | fob | front/alley | stairs/stor | restrm | garage | trash | mailbx | roof |
+| role | master | fob | entr/ally | stairs/stor | restrm | garage | trash | mailbx | roof |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | `owners` | N | Y | Y | Y | ? | Y | Y | Y | ? |
 | `lobby` | N | Y | Y | Y | Y | Y | Y | Y | ? |
